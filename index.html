@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the number game</title>
+   
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+   
+<div class="game-box">
+    <h2>🎯 Guess the Number</h2>
+     <script src="index.js"></script>
+    <p>Enter a max number and try to guess the correct one!</p>
+
+<input type="number" id="max" placeholder="Enter max number">
+    <button onclick="startGame()">Start Game</button>
+
+    <div id="guessArea" style="display:none;">
+        <input type="text" id="guess" placeholder="Enter your guess or 'quit'">
+        <button onclick="checkGuess()">Guess</button>
+    </div>
+
+    <div class="message" id="message"></div>
+</div> 
+</body>
+</html>
